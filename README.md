@@ -56,4 +56,6 @@ pip install humanize humanize.filesize humanize.i18n humanize.lists humanize.num
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي humanize، humanize.filesize، humanize.i18n، humanize.lists، humanize.number، humanize.time، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
