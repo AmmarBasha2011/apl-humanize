@@ -2,17 +2,12 @@
   "name": "humanize",
   "version": "1.0.0",
   "title": "مكتبة humanize للغة APL",
-  "description": "كلمات عربية للغة APL تلف humanize, humanize.filesize, humanize.i18n, humanize.lists, humanize.number, humanize.time.",
+  "description": "كلمات عربية للغة APL تلف humanize.",
   "entry": "humanize_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "humanize",
-    "humanize.filesize",
-    "humanize.i18n",
-    "humanize.lists",
-    "humanize.number",
-    "humanize.time"
+    "humanize"
   ],
   "keywords": [
     "apl",

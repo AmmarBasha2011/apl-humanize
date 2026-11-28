@@ -1,6 +1,6 @@
 # مكتبة humanize للغة APL
 
-كلمات عربية للغة APL تلف humanize, humanize.filesize, humanize.i18n, humanize.lists, humanize.number, humanize.time.
+كلمات عربية للغة APL تلف humanize.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها humanize، humanize.filesize، humanize.i18n، humanize.lists، humanize.number، humanize.time، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها humanize، فلازم تكون متسطبة:
 
 ```
-pip install humanize humanize.filesize humanize.i18n humanize.lists humanize.number humanize.time
+pip install humanize
 ```
 
 ## الكلمات اللي بتضيفها
@@ -58,4 +58,4 @@ pip install humanize humanize.filesize humanize.i18n humanize.lists humanize.num
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي humanize، humanize.filesize، humanize.i18n، humanize.lists، humanize.number، humanize.time، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي humanize، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
